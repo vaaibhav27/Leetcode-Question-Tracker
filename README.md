@@ -263,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0911-online-election](https://github.com/vaaibhav27/Leetcode/tree/master/0911-online-election) |
 | [0916-word-subsets](https://github.com/vaaibhav27/Leetcode/tree/master/0916-word-subsets) |
 | [0931-minimum-falling-path-sum](https://github.com/vaaibhav27/Leetcode/tree/master/0931-minimum-falling-path-sum) |
+| [0976-largest-perimeter-triangle](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0976-largest-perimeter-triangle) |
 | [0994-rotting-oranges](https://github.com/vaaibhav27/Leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/vaaibhav27/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/vaaibhav27/Leetcode/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
@@ -368,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vaaibhav27/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/vaaibhav27/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0836-rectangle-overlap](https://github.com/vaaibhav27/Leetcode/tree/master/0836-rectangle-overlap) |
+| [0976-largest-perimeter-triangle](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0976-largest-perimeter-triangle) |
 | [1201-ugly-number-iii](https://github.com/vaaibhav27/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vaaibhav27/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/vaaibhav27/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -401,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/vaaibhav27/Leetcode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0561-array-partition) |
 | [0678-valid-parenthesis-string](https://github.com/vaaibhav27/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0976-largest-perimeter-triangle](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0976-largest-perimeter-triangle) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/vaaibhav27/Leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/vaaibhav27/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [2029-stone-game-ix](https://github.com/vaaibhav27/Leetcode/tree/master/2029-stone-game-ix) |
@@ -467,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/vaaibhav27/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0658-find-k-closest-elements](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0658-find-k-closest-elements) |
 | [0888-fair-candy-swap](https://github.com/vaaibhav27/Leetcode/tree/master/0888-fair-candy-swap) |
+| [0976-largest-perimeter-triangle](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0976-largest-perimeter-triangle) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/vaaibhav27/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/vaaibhav27/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vaaibhav27/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -770,6 +774,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/vaaibhav27/Leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/vaaibhav27/Leetcode/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/vaaibhav27/Leetcode/tree/master/0455-assign-cookies) |
+| [0976-largest-perimeter-triangle](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0976-largest-perimeter-triangle) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -930,4 +935,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0561-array-partition) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
