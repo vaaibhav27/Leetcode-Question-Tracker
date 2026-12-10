@@ -11,15 +11,14 @@ public:
 
         for(int i = 0; i < operations.size(); i++) {
             
-            int old = operations[i][0];
-            int newVal = operations[i][1];
+            int o = operations[i][0];
+            int n = operations[i][1];
 
-            int idx = mp[old];
+            int idx = mp[o];
 
-            nums[idx] = newVal;
-
-            mp.erase(old);
-            mp[newVal] = idx;
+            nums[idx] = n;
+            mp.erase(o);
+            mp[n] = idx;
         }
 
         return nums;
