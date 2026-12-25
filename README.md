@@ -391,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/vaaibhav27/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/vaaibhav27/Leetcode/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/vaaibhav27/Leetcode/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/vaaibhav27/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/vaaibhav27/Leetcode/tree/master/0415-add-strings) |
