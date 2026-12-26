@@ -27,7 +27,7 @@ public:
                     freq[x + 2] > 0) {
 
                 freq[x]--;
-                freq[x]--;
+                freq[x + 1]--;
                 freq[x + 2]--;
 
                 need[x + 3]++;
