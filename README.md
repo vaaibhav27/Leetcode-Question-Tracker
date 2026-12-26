@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/vaaibhav27/Leetcode/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/vaaibhav27/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/vaaibhav27/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0659-split-array-into-consecutive-subsequences](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0677-map-sum-pairs](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0677-map-sum-pairs) |
 | [0705-design-hashset](https://github.com/vaaibhav27/Leetcode/tree/master/0705-design-hashset) |
 | [0748-shortest-completing-word](https://github.com/vaaibhav27/Leetcode/tree/master/0748-shortest-completing-word) |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/vaaibhav27/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0643-maximum-average-subarray-i](https://github.com/vaaibhav27/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0658-find-k-closest-elements) |
+| [0659-split-array-into-consecutive-subsequences](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0705-design-hashset](https://github.com/vaaibhav27/Leetcode/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/vaaibhav27/Leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/vaaibhav27/Leetcode/tree/master/0733-flood-fill) |
@@ -444,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/vaaibhav27/Leetcode/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/vaaibhav27/Leetcode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0561-array-partition) |
+| [0659-split-array-into-consecutive-subsequences](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0678-valid-parenthesis-string](https://github.com/vaaibhav27/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0976-largest-perimeter-triangle](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0976-largest-perimeter-triangle) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/vaaibhav27/Leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -923,6 +926,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0264-ugly-number-ii) |
 | [0506-relative-ranks](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0506-relative-ranks) |
 | [0658-find-k-closest-elements](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0658-find-k-closest-elements) |
+| [0659-split-array-into-consecutive-subsequences](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/vaaibhav27/Leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vaaibhav27/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vaaibhav27/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
