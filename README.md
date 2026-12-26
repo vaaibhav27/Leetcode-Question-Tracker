@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/vaaibhav27/Leetcode/tree/master/0705-design-hashset) |
 | [0748-shortest-completing-word](https://github.com/vaaibhav27/Leetcode/tree/master/0748-shortest-completing-word) |
 | [0771-jewels-and-stones](https://github.com/vaaibhav27/Leetcode/tree/master/0771-jewels-and-stones) |
+| [0781-rabbits-in-forest](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0781-rabbits-in-forest) |
 | [0804-unique-morse-code-words](https://github.com/vaaibhav27/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/vaaibhav27/Leetcode/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/vaaibhav27/Leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/vaaibhav27/Leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/vaaibhav27/Leetcode/tree/master/0733-flood-fill) |
 | [0748-shortest-completing-word](https://github.com/vaaibhav27/Leetcode/tree/master/0748-shortest-completing-word) |
+| [0781-rabbits-in-forest](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0781-rabbits-in-forest) |
 | [0804-unique-morse-code-words](https://github.com/vaaibhav27/Leetcode/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/vaaibhav27/Leetcode/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0821-shortest-distance-to-a-character) |
@@ -411,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vaaibhav27/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/vaaibhav27/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0672-bulb-switcher-ii](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0672-bulb-switcher-ii) |
+| [0781-rabbits-in-forest](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0781-rabbits-in-forest) |
 | [0836-rectangle-overlap](https://github.com/vaaibhav27/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0976-largest-perimeter-triangle](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0976-largest-perimeter-triangle) |
 | [1201-ugly-number-iii](https://github.com/vaaibhav27/Leetcode/tree/master/1201-ugly-number-iii) |
@@ -448,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0561-array-partition) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0678-valid-parenthesis-string](https://github.com/vaaibhav27/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0781-rabbits-in-forest](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0781-rabbits-in-forest) |
 | [0976-largest-perimeter-triangle](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0976-largest-perimeter-triangle) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/vaaibhav27/Leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/vaaibhav27/Leetcode/tree/master/1903-largest-odd-number-in-string) |
