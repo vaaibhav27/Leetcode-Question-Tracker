@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/vaaibhav27/Leetcode/tree/master/0647-palindromic-substrings) |
 | [0658-find-k-closest-elements](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0658-find-k-closest-elements) |
 | [0821-shortest-distance-to-a-character](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0821-shortest-distance-to-a-character) |
+| [0844-backspace-string-compare](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/vaaibhav27/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0917-reverse-only-letters](https://github.com/vaaibhav27/Leetcode/tree/master/0917-reverse-only-letters) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vaaibhav27/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/vaaibhav27/Leetcode/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0821-shortest-distance-to-a-character) |
 | [0830-positions-of-large-groups](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0830-positions-of-large-groups) |
+| [0844-backspace-string-compare](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0844-backspace-string-compare) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/vaaibhav27/Leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0916-word-subsets](https://github.com/vaaibhav27/Leetcode/tree/master/0916-word-subsets) |
 | [0917-reverse-only-letters](https://github.com/vaaibhav27/Leetcode/tree/master/0917-reverse-only-letters) |
@@ -576,6 +578,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0258-add-digits) |
 | [0289-game-of-life](https://github.com/vaaibhav27/Leetcode/tree/master/0289-game-of-life) |
 | [0415-add-strings](https://github.com/vaaibhav27/Leetcode/tree/master/0415-add-strings) |
+| [0844-backspace-string-compare](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0844-backspace-string-compare) |
 | [1389-create-target-array-in-the-given-order](https://github.com/vaaibhav27/Leetcode/tree/master/1389-create-target-array-in-the-given-order) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vaaibhav27/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vaaibhav27/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -825,6 +828,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/vaaibhav27/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/vaaibhav27/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/vaaibhav27/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0844-backspace-string-compare](https://github.com/vaaibhav27/Leetcode-Question-Tracker/tree/master/0844-backspace-string-compare) |
 | [1096-brace-expansion-ii](https://github.com/vaaibhav27/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vaaibhav27/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/vaaibhav27/Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
