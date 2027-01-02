@@ -11,27 +11,27 @@
  */
 class Solution {
 public:
+    vector<vector<int>> ans;
     vector<vector<int>> zigzagLevelOrder(TreeNode* root) {
-        vector<vector<int>> ans;
+        if(root == NULL) return ans;
+
         queue<TreeNode*> q;
         q.push(root);
-        if(root == NULL) return ans;
         bool flag = true;
         while(!q.empty()) {
-            int size = q.size();
-            vector<int> level(size);
-
-            for(int i = 0; i<size; i++) {
+            int s = q.size();
+            
+            vector<int> temp(s);
+            for(int i = 0; i < s; i++) {
                 TreeNode* node = q.front();
                 q.pop();
-                if(flag) level[i] = node->val;
-                else level[size-i-1] = node->val;
-
                 if(node->left != NULL) q.push(node->left);
                 if(node->right != NULL) q.push(node->right);
+                if(flag) temp[i] = node->val;
+                else temp[s-i-1] = node->val;
             }
-            flag =! flag;
-            ans.push_back(level);
+            flag = !flag;
+            ans.push_back(temp);
         }
         return ans;
     }
